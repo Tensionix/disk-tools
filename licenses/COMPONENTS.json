@@ -1,6 +1,6 @@
 {
   "schema": "audion.build_licenses.components.v1",
-  "generated_utc": "2026-10-29T01:22:34Z",
+  "generated_utc": "2026-12-14T02:02:23Z",
   "project_id": "audion-disk-tools",
   "project_name": "Audion Disk Tools",
   "scan_root": ".",
@@ -1109,7 +1109,7 @@
       "id": "nuget-microsoft.netcore.app.runtime.win-x64",
       "name": "Microsoft.NETCore.App.Runtime.win-x64",
       "normalized_name": "microsoft-netcore-app-runtime-win-x64",
-      "version": "10.0.14",
+      "version": "10.0.16",
       "license_summary": "MIT",
       "license_expression": "MIT",
       "linkage": "dynamic_library",
@@ -1124,21 +1124,21 @@
       "source_reference": {
         "type": "upstream_pin",
         "url": "https://github.com/dotnet/dotnet",
-        "version": "10.0.14",
-        "commit": "0427b9abbead3fa64c6655eb4290c537397131fa"
+        "version": "10.0.16",
+        "commit": "70751fcf866e05a69b085a8d9e233b5da81aef80"
       },
       "legal_documents": [
         {
           "sha256": "cfc21f5e8bd655ae997eec916138b707b1d290b83272c02a95c9f821b8c87310",
           "display_name": "LICENSE.TXT",
-          "source_path": "nuget/Microsoft.NETCore.App.Runtime.win-x64/10.0.14/LICENSE.TXT",
+          "source_path": "nuget/Microsoft.NETCore.App.Runtime.win-x64/10.0.16/LICENSE.TXT",
           "raw_size": 1139
         },
         {
-          "sha256": "c6926930d0181fa515076603e1305461b1bce5275a8b35337d75d2eef3acad4a",
+          "sha256": "5ed09a1ca2a44d77d205c5d0a07dced30ca4fb95bd1874760ba646e8c3c7daff",
           "display_name": "THIRD-PARTY-NOTICES.TXT",
-          "source_path": "nuget/Microsoft.NETCore.App.Runtime.win-x64/10.0.14/THIRD-PARTY-NOTICES.TXT",
-          "raw_size": 78041
+          "source_path": "nuget/Microsoft.NETCore.App.Runtime.win-x64/10.0.16/THIRD-PARTY-NOTICES.TXT",
+          "raw_size": 83209
         }
       ],
       "metadata": {
@@ -1147,9 +1147,9 @@
         ],
         "runtime_pack": true,
         "copyright": "© Microsoft Corporation. All rights reserved.",
-        "nuget": "https://www.nuget.org/packages/Microsoft.NETCore.App.Runtime.win-x64/10.0.14"
+        "nuget": "https://www.nuget.org/packages/Microsoft.NETCore.App.Runtime.win-x64/10.0.16"
       },
-      "license_fingerprint": "cedbe796343121b119bc022839827dadce16619abe9ae08ad9b3d65b240af93c"
+      "license_fingerprint": "432986ee6055f5426f9bac07fe6f999dc42f6bf908f1f0f49a16b93f790fe4e2"
     },
     {
       "id": "peazip",
@@ -1163,7 +1163,7 @@
       "bundled": true,
       "optional_runtime": false,
       "provider": "",
-      "artifact_sha256": "cc01cfa37c0785d29f3e11be41123aac21536df67d3c1387f87198ab4fae4433",
+      "artifact_sha256": "b86a0310bfb4f48d15b017c9dbcdd6d2d69e2b57f46b9868063eba03cb505556",
       "artifact_path": "Tools/PeaZip/res/bin/7z/7z.dll; Tools/PeaZip/res/bin/7z/7z.exe; Tools/PeaZip/res/bin/7z/7z.sfx; Tools/PeaZip/res/bin/7z/7zCon.linux.sfx; Tools/PeaZip/res/bin/7z/7zCon.sfx; Tools/PeaZip/res/bin/7z/Codecs/brotli.dll; Tools/PeaZip/res/bin/7z/Codecs/flzma2.dll; Tools/PeaZip/res/bin/7z/Codecs/lizard.dll",
       "obligation_class": "weak_copyleft",
       "redistributable": true,
@@ -1234,7 +1234,7 @@
       "id": "rclone",
       "name": "rclone",
       "normalized_name": "rclone",
-      "version": "1.75.2",
+      "version": "1.76.1",
       "license_summary": "MIT",
       "license_expression": "MIT",
       "linkage": "separate_program",
@@ -1242,14 +1242,14 @@
       "bundled": true,
       "optional_runtime": false,
       "provider": "",
-      "artifact_sha256": "8989bc9f42791cce031e94d0db0a99b5cabbc03b3dbd04d24a5567df403f9f27",
+      "artifact_sha256": "4f63b094ab08815208832c936b0cbbf270ea45b9a5f68b393f66fbad248d9e82",
       "artifact_path": "Tools/rclone/README.txt; Tools/rclone/rclone.exe; Tools/rclone/version.txt",
       "obligation_class": "permissive",
       "redistributable": true,
       "source_reference": {
         "type": "upstream_pin",
         "url": "https://github.com/rclone/rclone/releases",
-        "version": "1.75.2",
+        "version": "1.76.1",
         "winget_id": "Rclone.Rclone",
         "sha256": ""
       },
@@ -1291,7 +1291,7 @@
           "source_archive": {
             "type": "upstream_pin",
             "url": "https://github.com/rclone/rclone/releases",
-            "version": "1.75.2",
+            "version": "1.76.1",
             "winget_id": "Rclone.Rclone",
             "sha256": ""
           }
@@ -1437,7 +1437,7 @@
       "bundled": true,
       "optional_runtime": false,
       "provider": "",
-      "artifact_sha256": "7811e4f4945db23f6dd51bdc79b4a27e9b3b4378b46b3e522cf752ec253eccf3",
+      "artifact_sha256": "b4cfe457a15fc039369344ef9156f781f14d918230afe4ef00e4dd680be0f662",
       "artifact_path": "Tools/terminal/.portable; Tools/terminal/CascadiaCode.ttf; Tools/terminal/CascadiaCodeItalic.ttf; Tools/terminal/CascadiaMono.ttf; Tools/terminal/CascadiaMonoItalic.ttf; Tools/terminal/Images/terminal_contrast-black.ico; Tools/terminal/Images/terminal_contrast-white.ico; Tools/terminal/Microsoft.Terminal.Control.dll",
       "obligation_class": "permissive",
       "redistributable": true,

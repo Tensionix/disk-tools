@@ -159,9 +159,9 @@ version: bundled
 url: https://github.com/microsoft/edit
 
 Component: Microsoft.NETCore.App.Runtime.win-x64
-Version/profile: 10.0.14
+Version/profile: 10.0.16
 Method: upstream_pin
-version: 10.0.14
+version: 10.0.16
 url: https://github.com/dotnet/dotnet
 
 Component: PeaZip
@@ -172,9 +172,9 @@ url: https://peazip.github.io/
 winget_id: Giorgiotani.Peazip
 
 Component: rclone
-Version/profile: 1.75.2
+Version/profile: 1.76.1
 Method: upstream_pin
-version: 1.75.2
+version: 1.76.1
 url: https://github.com/rclone/rclone/releases
 winget_id: Rclone.Rclone
 
