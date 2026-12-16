@@ -8,14 +8,15 @@
   <a href="https://github.com/Tensionix/disk-tools/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/Tensionix/disk-tools?style=flat-square&color=5fd08a&logo=apache&logoColor=white&cacheSeconds=3600"></a>
 </p>
 
-**Version 5.42.1** · 2026-12-14 · 107.7 MB
+**Version 5.43.1** · 2026-12-16 · 108.2 MB
 
-- [Direct download](https://audion.dev/get/disk-tools/5.42.1/Audion_Disk_Tools_v5.42.1_Full.zip) — unmetered, no rate limits
+- [Direct download](https://dl.audion.dev/disk-tools/5.43.1/Audion_Disk_Tools_v5.43.1_Full.zip) — unmetered, no rate limits
 - [Project page](https://audion.dev/downloads/disk-tools) — every version and how to install
+- [GitHub release](https://github.com/Tensionix/disk-tools/releases/tag/v5.43.1)
 
 <p align="center"><img src="Docs/screenshot.png" alt="The program window" width="560"></p>
 
-`SHA-256: a96a76a06b63c3b6bf4a0ddf1757dfafec534b779ae8936c32874c1d760366b5`
+`SHA-256: 382661f328574a568c04140fc16629e3c8fe5e62c446ffac29d1e89449ec06f6`
 
 ---
 
