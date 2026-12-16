@@ -10,13 +10,13 @@
 
 **Version 5.43.1** · 2026-12-16 · 108.2 MB
 
-- [Direct download](https://dl.audion.dev/disk-tools/5.43.1/Audion_Disk_Tools_v5.43.1_Full.zip) — unmetered, no rate limits
+- [Direct download](https://dl.audion.dev/disk-tools/5.43.1/Audion_Disk_Tools_v5.43.1.zip) — unmetered, no rate limits
 - [Project page](https://audion.dev/downloads/disk-tools) — every version and how to install
 - [GitHub release](https://github.com/Tensionix/disk-tools/releases/tag/v5.43.1)
 
 <p align="center"><img src="Docs/screenshot.png" alt="The program window" width="560"></p>
 
-`SHA-256: 382661f328574a568c04140fc16629e3c8fe5e62c446ffac29d1e89449ec06f6`
+`SHA-256: 504b7e441a090469ce153b23f275fc5cf309c3fefe235b4e9495fdbf6a07a682`
 
 ---
 
