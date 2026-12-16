@@ -1,7 +1,7 @@
 {
   "schema": "audion.build_licenses.pack_manifest.v1",
-  "generated_utc": "2026-12-14T02:02:23Z",
-  "run_id": "20261214T020222Z_audion-disk-tools_8c6d340d",
+  "generated_utc": "2026-12-16T03:38:25Z",
+  "run_id": "20261216T033824Z_audion-disk-tools_fe61eee8",
   "project_id": "audion-disk-tools",
   "project_name": "Audion Disk Tools",
   "scan_root": ".",
@@ -19,8 +19,8 @@
     },
     {
       "name": "COMPONENTS.json",
-      "sha256": "07fb7d88b9e09b269e01d9bef847db24555e6a6e52f0ad30202d452e79a4ceda",
-      "size": 56131
+      "sha256": "774be73a9fe4f2463a98ab58bce13a223f04d9ddea6cc0f71c90cf96444dd6ed",
+      "size": 56053
     },
     {
       "name": "_records.json",
@@ -29,7 +29,7 @@
     },
     {
       "name": "LICENSE_SCAN_REPORT.md",
-      "sha256": "d5c9573fb1db8fe2c890fc71d7e4b70150626b22bcf0681662afcc970f4140f9",
+      "sha256": "d6e006ef90e8aa91d47a8ad9aef1a331d201c2a221cca7e7cdbecc6ee879bb6c",
       "size": 3527
     }
   ]

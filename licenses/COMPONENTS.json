@@ -1,6 +1,6 @@
 {
   "schema": "audion.build_licenses.components.v1",
-  "generated_utc": "2026-12-14T02:02:23Z",
+  "generated_utc": "2026-12-16T03:38:25Z",
   "project_id": "audion-disk-tools",
   "project_name": "Audion Disk Tools",
   "scan_root": ".",
@@ -940,11 +940,9 @@
       ],
       "metadata": {
         "embedded_in": [
-          "Source/App.axaml.cs",
           "Source/MainWindow.axaml",
           "Source/MainWindow.axaml.cs",
-          "Source/Views/FilePanel.axaml",
-          "Source/Views/FilePanel.axaml.cs"
+          "Source/Views/FilePanel.axaml"
         ],
         "embedding": "Icon outlines from lucide-static 1.48.0, redrawn or generated into the program's code. Icons derived from Feather are MIT (Cole Bemis), listed in the licence file."
       },

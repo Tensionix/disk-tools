@@ -19,15 +19,21 @@
 
 ## The window
 
-At the top — everything that acts on both panels and the whole program: the sections (SETTINGS, MASKS, COLORS), in the middle — the program and its tools with their versions, on the right — the BLAKE3 box, MT with the thread count, the NO CACHE box, the eye (hidden and system files, Ctrl+H), two menus (**Aa** for font size and horizontal lines for row spacing), language, theme, ABOUT. The sun opens four themes: **Audion Vault Dark** (the default — the interface in the colours of Audion DPI Manager: the run buttons green, the dangerous ones orange, seen before they are pressed), **Audion Dark**, **Audion Code Dark** (the Code Dark theme of Audion DocFlow — warm graphite, a blue accent, danger in burnt orange) and **Audion Light**.
+At the top — everything that acts on both panels and the whole program: the sections (SETTINGS, MASKS, COLORS), in the middle — the program and its tools with their versions, on the right — the BLAKE3 box, MT with the thread count, the NO CACHE box, the eye (hidden and system files, Ctrl+H), two menus (**Aa** for font size and horizontal lines for row spacing), language, theme, ABOUT. The sun opens four themes: **Audion Vault Dark** (default), **Audion Dark**, **Audion Code Dark** (the Code Dark theme of Audion DocFlow — warm graphite, a blue accent, danger in burnt orange) and **Audion Light**.
 
 The bottom buttons show the shortcut and action. Hover over a button for details. To keep the second line visible, turn on **CAPTIONS** in **SETTINGS**. In narrow windows the buttons move closer together, with extra space between groups.
+
+**Operation buttons.** A green line marks copy commands (F5, F11). Amber marks moving files (F6) and sync operations that can delete files (F12, BISYNC). Red marks Delete (F8) and the restart and shutdown buttons. Hover to see the colour fill the button. Pressing darkens the fill while the text keeps its original colour.
 
 Below — two panels. The active one has a sea-blue frame: it is the source, the other one the target. At the bottom — the status line with the progress bar and STOP, and the operation buttons under it.
 
 A section opens in place of the panels and closes with the same button, the ✕ in its corner or Esc.
 
 ## A panel
+
+**Path and tabs.** The two Hairline buttons on the right of the tabs act on their own panel. The left button opens the clipboard path. Hold Ctrl for a new tab. Leaving a pinned folder keeps the original tab. A file path opens its parent and selects the file. The right button copies the full path of the current folder regardless of marked items. In the drive list, choose a folder first.
+
+The full path is visible by default. Click any folder in it to open that level. SETTINGS → TABS → Full path can hide this row on both sides. Filters and clipboard buttons stay available. With a tab width limit, long names fade at the right edge. Hover over the tab to see its full path.
 
 - **Three rows above the list** that never trade places: drives, the panel controls, tabs. Only the tabs wrap; the window and the splitter stop before buttons could overlap.
 - **Drives** — the first row: DRIVES opens the drive list, a click on a drive returns to the last folder opened on it, as in TC; the chevron at the end of the row lists every drive with its label and free space (Alt+F1 — the left panel, Alt+F2 — the right), the drive letter picks it at once.
